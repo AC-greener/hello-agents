@@ -1,0 +1,23 @@
+{
+  "name": "@hello-agents/chapter7-ts",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --import tsx --test tests/*.test.ts",
+    "build": "tsc -p tsconfig.json",
+    "start:simple": "tsx src/my-simple-agent.ts",
+    "start:react": "tsx src/my-react-agent.ts",
+    "start:plan": "tsx src/my-plan-solve-agent.ts",
+    "start:reflection": "tsx src/my-reflection-agent.ts"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "openai": "^4.78.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.7",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3"
+  }
+}
